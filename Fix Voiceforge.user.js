@@ -1,13 +1,12 @@
-// ==UserScript==
+q// ==UserScript==
 // @name    Fix Voiceforge
 // @include https://www.voiceforge.com/*
 // @description Quick and dirty monkeypatch for the VoiceForge demo page requesting an HTTP version of JQuery.
 // @version 1
-// @namespace https://greasyfork.org/users/200317
+// @namespace httqps://greasyfork.org/users/200317
 // ==/UserScript==
 
 (function(s) {
-  r = new XMLHttpRequest(); // yep, really
   r.addEventListener("load", (function() {
   	e = document.createElement('script');
     e.type = 'text/javascript'; // just to be safe
